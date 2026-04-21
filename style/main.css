@@ -1,0 +1,10 @@
+@import "./layout/form.css";
+@import "./layout/filter.css";
+@import "./layout/tasks.css";
+
+body {
+  margin: 0;
+background-color: #f0f7f4;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+

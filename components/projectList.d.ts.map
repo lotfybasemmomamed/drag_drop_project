@@ -1,0 +1,1 @@
+{"version":3,"file":"projectList.d.ts","sourceRoot":"","sources":["../../src/components/projectList.ts"],"names":[],"mappings":"AAKA,qBAAa,WAAW;IAGR,OAAO,CAAC,IAAI;IAFxB,OAAO,CAAC,WAAW,CAAiB;gBAEhB,IAAI,EAAE,SAAS,GAAG,QAAQ,GAAG,UAAU;IAS3D,OAAO,CAAC,SAAS;IAejB,OAAO,CAAC,WAAW;CAStB"}
